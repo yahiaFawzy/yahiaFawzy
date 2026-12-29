@@ -1,7 +1,7 @@
 <img src="images/banner.svg" width="100%" alt="Yahia Fawzy, Senior Unity Developer. Games and XR worlds people actually play.">
 
 <p align="center">
-  <b><a href="https://yahiafawzy.github.io/portoflio-public/">Portfolio</a></b> &nbsp;·&nbsp;
+  <b><a href="https://yahiafawzy.github.io/portfolio-public/">Portfolio</a></b> &nbsp;·&nbsp;
   <b><a href="https://www.linkedin.com/in/yahia-fawzy-41b142165">LinkedIn</a></b>
 </p>
 
